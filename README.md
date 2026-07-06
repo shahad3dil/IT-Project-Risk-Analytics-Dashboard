@@ -8,7 +8,7 @@ This Power BI dashboard provides a comprehensive analysis of IT enterprise proje
 ## Live Preview
 > **Note to Recruiters:** Below is a high-level preview of the completed interactive dashboard layout.
 
-<img.src="IT project.jpg">
+<img src="IT project.jpg" width="100%" alt="HR Insights Dashboard Preview">
 
 ---
 
