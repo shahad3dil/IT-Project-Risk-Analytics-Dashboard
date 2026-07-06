@@ -1,43 +1,49 @@
-# IT Project Risk & Performance Dashboard
+# Enterprise IT Projects: Risk & Performance Analytics
 
-## Project Overview
-This Power BI dashboard provides a comprehensive analysis of IT enterprise projects, focusing on project budget allocation, risk levels, team dynamics, and complexity metrics. The project is designed to help IT project management offices (PMOs) and executives monitor resource utilization, identify high-risk areas, and optimize project delivery workflows in alignment with data-driven decision-making.
+## Executive Summary
+This Business Intelligence solution delivers an advanced, high-impact analytical layer over complex IT project portfolios. Built using Power BI, the dashboard translates raw operational metrics into strategic foresight—enabling PMOs and IT Executives to monitor budget utilization velocity, decode risk concentrations, and evaluate cross-departmental project complexity in real-time.
 
 ---
 
-## Live Preview
-> **Note to Recruiters:** Below is a high-level preview of the completed interactive dashboard layout.
+## Visual Interface
+> Recruiter Note: The interactive layout of the analytical control center is previewed below.
 
 <img src="IT project.jpg" width="100%" alt="HR Insights Dashboard Preview">
 
 ---
 
-## Key Metrics & Insights
-* **Financial Oversight:** Successfully tracked an enterprise portfolio budget totaling **$4.57 Billion**.
-* **Risk Management:** Isolated and highlighted the **Critical Risk Levels** across various project types.
-* **Team Efficiency:** Monitored human resource metrics, demonstrating an average team size of **15.39** and a stable employee turnover rate of **0.29**.
-* **Risk & Complexity Correlation:** Modeled a custom scatter matrix mapping `Change Request Frequency` against `Complexity Scores` to isolate tech-heavy anomalies (`IT Projects`).
+## Operational Intelligence & Key Takeaways
+
+### 📐 Project Architecture & Scale
+* Global Budget Allocation: Architected a data view tracking a monumental enterprise portfolio valued at $4.57 Billion.
+* Workforce Deployment: Evaluated team dynamics across business lines, revealing an optimal average benchmark of 15.39 Specialists per project initiative.
+
+### ⚡ Risk Concentration & Mitigations
+* Critical Thresholds: Formulated a distinct classification layer that successfully isolated and tagged Critical Risks threatening delivery timelines.
+* Turnover Stability: Analyzed workforce movement metrics, capturing an institutional talent retention and turnover benchmark of 0.29.
+
+### 📊 Matrix Dynamics (Risk vs. Complexity)
+* IT Core Isolation: Developed a advanced scatter matrix mapping Change Request Frequency against Complexity Scores. This uniquely pinpoints tech-driven anomalies and resource-heavy IT initiatives against traditional corporate segments.
 
 ---
 
-## Skills & Technical Implementation
-This dashboard demonstrates end-to-end Business Intelligence (BI) capabilities, including:
-* **Data Cleaning & Transformation:** Handled missing values, standardized variables, and prepared raw datasets.
-* **Advanced Data Modeling:** Formulated optimized schemas to handle project-level attributes.
-* **UI/UX & Dashboard Design:** Created a modern, clean corporate dashboard with proper visual hierarchy, balanced padding, custom containerized layouts, and advanced conditional formatting (gradients mapped to budget values).
+## Engineered Competencies & Technical Blueprint
+* Strategic UI/UX Architecture: Designed a modern, containerized dark-and-light dashboard layout with custom rounded padding (12px), optimized for fast cognitive processing and executive decision-making.
+* Advanced Visual Analytics: Implemented conditional color gradient matrices that automatically scale layout colors from muted tones to deep navy, directly corresponding to budget weight.
+* Data Synthesis: Standardized multi-layered technical variables (Complexity, Turnover, and Budgets) into a unified corporate reporting structure.
 
 ---
 
-## Project Repository Files
-* `IT_Project_Dashboard.pbix` - The core interactive Power BI application.
-* `project_risk_raw_dataset.csv` - The raw source dataset utilized for analytics.
-* `README.md` - Documentation of the project workflow.
+## Repository Artifacts
+* IT_Project_Dashboard.pbix - Core business intelligence application and interactive visual layer.
+* project_risk_raw_dataset.csv - Prepared source dataset containing project performance entries.
 
 ---
 
-## How to Run the Project
-1. Download and install [Power BI Desktop](https://powerbi.microsoft.com/).
-2. Clone or download this repository to your local machine.
-3. Open the `IT_Project_Dashboard.pbix` file to explore the interactive elements, filters, and charts.
+## Deployment Instructions
+1. Ensure [Power BI Desktop](https://powerbi.microsoft.com/) is installed on your workstation.
+2. Clone or download this repository locally.
+3. Launch the IT_Project_Dashboard.pbix file to interact with live filters, slicers, and relational visual matrices.
 
 ---
+Portfolio Metadata *Developed by Shahad Alhussain | Systems Analysis & Management Information Systems (MIS)*
